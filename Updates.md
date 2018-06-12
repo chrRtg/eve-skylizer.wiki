@@ -43,17 +43,28 @@ This is quite simple if you follow these steps:
 
 ### 1. fetch fresh static data
 
-> download them from Steve Ronuken (fuzzwork.co.uk)
+> download them from Steve Ronuken ([fuzzwork.co.uk](http://fuzzwork.co.uk/dump/))
 
+~~~shell
 wget https://www.fuzzwork.co.uk/dump/latest/invCategories.sql.bz2
+
 wget https://www.fuzzwork.co.uk/dump/latest/invGroups.sql.bz2
+
 wget https://www.fuzzwork.co.uk/dump/latest/invMarketGroups.sql.bz2
+
 wget https://www.fuzzwork.co.uk/dump/latest/invTypes.sql.bz2
+
 wget https://www.fuzzwork.co.uk/dump/latest/invTypeMaterials.sql.bz2
+
 wget https://www.fuzzwork.co.uk/dump/latest/mapDenormalize.sql.bz2
+
 wget https://www.fuzzwork.co.uk/dump/latest/mapLocationWormholeClasses.sql.bz2
+
 wget https://www.fuzzwork.co.uk/dump/latest/mapSolarSystemJumps.sql.bz2
+
 wget https://www.fuzzwork.co.uk/dump/latest/trnTranslations.sql.bz2
+
+~~~
 
 ### 2. import to your database
 

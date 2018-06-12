@@ -2,9 +2,9 @@
 
 **Content**
 
-* [Changelog](Changlog.md)
-* [Update the application](Updates.md)
-* [How to install](Install.md)
+* [Changelog](Changelog)
+* [Update the application](Updates)
+* [How to install](Install)
 
 
 

@@ -1,6 +1,6 @@
 # Changelog
 
-To update skŸlizer refer to the [update the application](Updates.md) section of the skŸlizer wiki.
+To update skŸlizer refer to the [update the application](Updates) section of the skŸlizer wiki.
 
 
 
@@ -10,7 +10,7 @@ To update skŸlizer refer to the [update the application](Updates.md) section of
 - Moons - now skŸlizer show all moons, regardless of some scanned him or not
 - Internationalization - regardless if you play Eve with English, Russian, German or French, your moon-scan is understood by skŸlizer
 - Stability & Security - core parts of the code has been improved for stability and safety
-- improved command line updater (see [Updates](Updates.md))
+- improved command line updater (see [Updates](Updates))
 - updated database dump with full alliance and corporation database and fresh EVE Online static data from 30.05.2018.
 
 **2018-05-16**

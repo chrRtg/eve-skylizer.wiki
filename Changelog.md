@@ -12,6 +12,7 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - Stability & Security - core parts of the code has been improved for stability and safety
 - improved command line updater (see [Updates](Updates)) (you may have to change your cron-job!)
 - updated database dump with full alliance and corporation database and fresh EVE Online static data from 30.05.2018.
+- PHP 7.1 is now minimum requirement, PHP 7.2 is preferred.
 
 **2018-05-16 (V1.0.3)**
 

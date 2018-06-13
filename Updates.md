@@ -8,8 +8,11 @@ After updating from GIT please follow these steps:
    `composer update`
 2. clear the caches with 
    `rm ./data/cache/*.php`
-3. migrate (update) database with 
+3. check if a migration update is available
+   `./vendor/doctrine/doctrine-module/bin/doctrine-module migrations:status`
+4. migrate (update) database with 
    `./vendor/doctrine/doctrine-module/bin/doctrine-module migrations:migrate`
+5. repeat step 3. - if "New Migrations" indicate furter migrations repeat steps 4. and then 3. again.
 
 # Update Data
 

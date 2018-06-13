@@ -8,11 +8,19 @@ After updating from GIT please follow these steps:
    `composer update`
 2. clear the caches with 
    `rm ./data/cache/*.php`
-3. check if a migration update is available
+
+###  MySQL 5.7 or better
+
+1. check if a migration update is available
    `./vendor/doctrine/doctrine-module/bin/doctrine-module migrations:status`
-4. migrate (update) database with 
+2. migrate (update) database with 
    `./vendor/doctrine/doctrine-module/bin/doctrine-module migrations:migrate`
-5. repeat step 3. - if "New Migrations" indicate furter migrations repeat steps 4. and then 3. again.
+3. repeat step 3. - if "New Migrations" indicate furter migrations repeat steps 4. and then 3. again.
+
+###  MySQL 5.5 or 5.6
+
+1. please import the SQL file in `./ressource/db_update/skylizer_180613-upd_nodata.sql.bz2`
+   This file does not overwrite your scanned moons, users, roles or permission. 
 
 # Update Data
 

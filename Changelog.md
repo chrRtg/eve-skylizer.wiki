@@ -4,6 +4,10 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 
 
 
+**2018-06-18 (V1.1.1)**
+
+- bug fix in user and role management - pages were not accessible if missing database entries
+
 **2018-06-13 (V1.1.0)**
 
 - Structures - which kind structure has been anchored, who is the owner and what is the name of the structure?

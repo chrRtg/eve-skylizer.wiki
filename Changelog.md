@@ -4,6 +4,10 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 
 
 
+**2018-06-22 (V1.1.2)**
+
+ - hover over struture name or structure owner shows a tooltip with detailed information
+
 **2018-06-18 (V1.1.1)**
 
 - bug fix in user and role management - pages were not accessible if missing database entries

@@ -7,8 +7,7 @@ After updating from GIT please follow these steps:
 1. run composer update 
    `composer update`
 2. clear the caches with 
-   `rm ./data/cache/*.php`
-
+   `rm -Rf ./data/cache/*`
 ###  MySQL 5.7 or better
 
 1. check if a migration update is available

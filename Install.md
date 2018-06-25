@@ -49,7 +49,7 @@ Import database from your skŸlizer respository:
 ```shell
 cd ./ressource/db_import/
 bunzip2 *.bz2
-mysql -u root -p skylizer <./sl_full_dump_*.sql
+mysql skylizer -u root -p <./sl_full_dump_*.sql
 ```
 
 ## Apache virtual host

@@ -8,6 +8,10 @@ Then run composer as follows:
 ```bash
 php composer.phar install
 ```
+or (dependant on your configuration)
+```bash
+composer install
+```
 
 The composer command will install the dependencies, in particular Zend Framework 3 and Doctrine 2 and some more.
 

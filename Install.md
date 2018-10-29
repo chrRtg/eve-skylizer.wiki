@@ -174,6 +174,12 @@ Logfiles are beeing stored in ´./data/log/´, one file each day. Please log-rot
 
 Now you should be able to see the skylizer website by visiting the link "http://skylizer.your.domain/". 
 
+## BANG!- big problem?
+Does your Skylizer look like this, with a fat huge error message?
+`Fatal error: Uncaught Zend\ServiceManager\Exception\ServiceNotFoundException: Unable to resolve service "MyLogger" to a factory;`
+
+In this case please clear theclear the caches with `rm -Rf ./data/cache/*` and reload your browser.
+
 ## Development
 
 You're invited to add modules or enhance functionality to skŸlizer or even build your own application on it. 

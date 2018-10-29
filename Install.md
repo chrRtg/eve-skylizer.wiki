@@ -176,9 +176,11 @@ Now you should be able to see the skylizer website by visiting the link "http://
 
 ## BANG!- big problem?
 Does your Skylizer look like this, with a fat huge error message?
-`Fatal error: Uncaught Zend\ServiceManager\Exception\ServiceNotFoundException: Unable to resolve service "MyLogger" to a factory;`
+```php
+Fatal error: Uncaught Zend\ServiceManager\Exception\ServiceNotFoundException: Unable to resolve service "MyLogger" to a factory;
+```
 
-In this case please clear theclear the caches with `rm -Rf ./data/cache/*` and reload your browser.
+In this case please clear theclear the caches with **`rm -Rf ./data/cache/*`** and reload your browser.
 
 ## Development
 

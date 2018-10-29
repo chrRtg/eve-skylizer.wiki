@@ -174,6 +174,8 @@ Logfiles are beeing stored in ´./data/log/´, one file each day. Please log-rot
 
 Now you should be able to see the skylizer website by visiting the link "http://skylizer.your.domain/". 
 
+If he run well please have look at the [Update the application](Updates) page in this wiki to learn how to update prices, corporation and alliances as well the Eve static data.
+
 ## BANG!- big problem?
 Does your Skylizer look like this, with a fat huge error message?
 ```php

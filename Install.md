@@ -8,6 +8,10 @@ Then run [composer](https://getcomposer.org) as follows:
 ```sh
 composer install
 ```
+or (dependant on your configuration)
+```bash
+composer install
+```
 
 The composer command will install the dependencies, in particular Zend Framework 3 and Doctrine 2 and some more.
 
@@ -192,7 +196,15 @@ rm -Rf ./data/cache/*
 
 Now you should be able to see the skylizer website by visiting the link "[http://skylizer.your.domain/](http://skylizer.your.domain/)".
 
-Detailed information how to keep your data uddated you find at [Update the application](Updates).
+If he run well please have look at the [Update the application](Updates) page in this wiki to learn how to update prices, corporation and alliances as well the Eve static data.
+
+## BANG!- big problem?
+Does your Skylizer look like this, with a fat huge error message?
+```php
+Fatal error: Uncaught Zend\ServiceManager\Exception\ServiceNotFoundException: Unable to resolve service "MyLogger" to a factory;
+```
+
+In this case please clear the application caches with **`rm -Rf ./data/cache/*`** and reload your browser.
 
 ## Development
 

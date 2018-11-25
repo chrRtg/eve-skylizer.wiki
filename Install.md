@@ -1,6 +1,8 @@
 # Install skŸlizer
 
-To download skŸlizer as a ZIP archive, click the Clone or Download button. If download is complete, unpack the archive to some directory.
+To install  you may click in github the Download button to get skŸlizer as a ZIP archive. Or you may either clone it using the git command.
+
+If the download or pull is complete, unpack the archive to some directory.
 It can be your web server home directory (e.g. `/var/www/html`).
 
 Then run [composer](https://getcomposer.org) as follows:
@@ -8,9 +10,11 @@ Then run [composer](https://getcomposer.org) as follows:
 ```sh
 composer install
 ```
+
 or (dependant on your configuration)
+
 ```bash
-composer install
+php composer install
 ```
 
 The composer command will install the dependencies, in particular Zend Framework 3 and Doctrine 2 and some more.
@@ -59,7 +63,9 @@ mysql -u root -p skylizer <./skylizer_basedata.sql
 
 ## Apache virtual host
 
-Then create an Apache virtual host. It should look like below:
+Then create an Apache virtual host. 
+
+>Please mind: you direct your web server to the ./public subfolder of skŸlizer.
 
 ```apache
 <VirtualHost *:80>
@@ -74,7 +80,7 @@ Then create an Apache virtual host. It should look like below:
 </VirtualHost>
 ```
 
-## Application Configuration
+## skŸlizer applicationcConfiguration
 
 Create `config/autoload/local.php` config file by copying its distrib version:
 

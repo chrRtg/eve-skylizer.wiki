@@ -36,11 +36,7 @@ For more information or help
 ./bin/import-staticdata.sh -h
 ~~~
 
-To update data a command line tool offer you some opportunities.  To learn about the available options use the command  
-
-~~~shell
-/usr/bin/php ./bin/skylizer_console.php --help
-~~~
+If the script does not run in your environment you should follow the procedure as described in `./ressource/readme_update.txt`
 
 ### Update Prices
 

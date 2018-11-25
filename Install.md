@@ -80,7 +80,7 @@ Then create an Apache virtual host.
 </VirtualHost>
 ```
 
-## skŸlizer applicationcConfiguration
+## skŸlizer application Configuration
 
 Create `config/autoload/local.php` config file by copying its distrib version:
 

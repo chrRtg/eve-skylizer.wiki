@@ -63,7 +63,7 @@ mysql -u root -p skylizer <./skylizer_basedata.sql
 
 ## Apache virtual host
 
-Then create an Apache virtual host. 
+Then create an Apache virtual host.
 
 >Please mind: you direct your web server to the ./public subfolder of skŸlizer.
 
@@ -206,6 +206,7 @@ If he run well please have look at the [Update the application](Updates) page in
 
 ## BANG!- big problem?
 Does your Skylizer look like this, with a fat huge error message?
+
 ```php
 Fatal error: Uncaught Zend\ServiceManager\Exception\ServiceNotFoundException: Unable to resolve service "MyLogger" to a factory;
 ```

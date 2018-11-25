@@ -18,6 +18,17 @@
 
 ## Update Data
 
+### Maintenance mode
+
+To enable the maintenance mode, to lock out all users rename `./public/_maintenance.html` to `./public/maintenance.html`. To lift the maintenance mode rename `./public/maintenance.html` back to `./public/_maintenance.html`.
+
+If you would like to have access to your skŸlizer even if maintenance mode is enables edit the `.htaccess` file in server root, enter your IP adress:
+
+~~~apache
+RewriteCond %{REMOTE_ADDR} !^101\.202\.111\.222
+~~~
+
+
 ### Update static data from EVE
 
 After any major EVE Online the static data used by skŸlizer has to be updated too.

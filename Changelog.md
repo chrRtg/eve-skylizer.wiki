@@ -6,8 +6,7 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 
 ### What's next
 
-- autosubmit scans
-- Users wish list (**feel free to suggest!**)
+- implement users wish list (**feel free to suggest!**)
 - darken signatures the older they become
 - remove sites after lifetime has been exceeded / cronjob?
 - cosmicManager parseScan() - does scan match local system?
@@ -20,23 +19,28 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 
 - add wormhole metadata (really, we already have enough wormhole mappers who does the job better)
 
+## 2018-11-25 (v2.0.1)
+
+- (D)Scan: added "unscanned" filter and view to (D)Scan
+- (D)Scan: on paste autosubmit
+
 ## 2018-11-25 (v2.0.0)
 
-- new module "(D)Scan" to analyze and store SCAN results and to enhance the data
-- clean up documentation
 - generic fuzzwork data importer (bash script)
-- allow pseudo connetions to High, Low, 0.0 und W-space
-- add wormhole connections
-- make wormhole connections removable
-- link wormhole connections    delete scan button / function
-- jump after scan into current system
-- highlight newly added signatures in table
-- remove signatures because no longer in scan/dscan
-- filter by type
-- filter by type -> set to "show all"
-- system index overlay, click on systemname
-- delete structures
-- edit structures of any kind
+- new module "(D)Scan" to analyze and store SCAN results and to enhance the data
+- (D)Scan: allow pseudo connetions to High, Low, 0.0 und W-space
+- (D)Scan: add wormhole connections
+- (D)Scan: make wormhole connections removable
+- (D)Scan: link wormhole connections    delete scan button / function
+- (D)Scan: jump after scan into current system
+- (D)Scan: highlight newly added signatures in table
+- (D)Scan: remove signatures because no longer in scan/dscan
+- (D)Scan: filter by type
+- (D)Scan: filter by type -> set to "show all"
+- (D)Scan: system index overlay, click on systemname
+- (D)Scan: edit structures of any kind
+- Moons / (D)Scan: delete structures
+- clean up documentation
 - lot of small bug fixes
 
 ## 2018-06-22 (V1.1.2)

@@ -19,6 +19,10 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 
 - add wormhole metadata (really, we already have enough wormhole mappers who does the job better)
 
+## 2018-12-15 (v2.0.2)
+
+- (D)Scan: Bugfix : comma detection : "2,48 AU" in English client on a German Windows, but "2.48 AU" with English/English
+
 ## 2018-11-25 (v2.0.1)
 
 - (D)Scan: added "unscanned" filter and view to (D)Scan

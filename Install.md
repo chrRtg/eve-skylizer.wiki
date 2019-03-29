@@ -2,6 +2,22 @@
 
 To install  you may click in github the Download button to get skŸlizer as a ZIP archive. Or you may either clone it using the git command.
 
+### :warning: consider before you install
+
+This guide is written with a Unix server in mind. However, commands and syntax differ on various environments.
+
+**Example**
+
+```sh
+# works on Linux
+mysql -u root -p skylizer <./skylizer_install.sql
+
+# works on Windows
+mysql --user=root --password=skylizer --database=dbname
+```
+
+##  Install
+
 If the download or pull is complete, unpack the archive to some directory.
 It can be your web server home directory (e.g. `/var/www/html`).
 

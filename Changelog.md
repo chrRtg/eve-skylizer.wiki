@@ -1,3 +1,6 @@
+[![Sonarcloud Status](https://sonarcloud.io/api/project_badges/measure?project=chrRtg_eve-skylizer&metric=alert_status)](https://sonarcloud.io/api/project_badges/measure?project=chrRtg_eve-skylizer)
+
+
 # Changelog
 
 To update skŸlizer refer to the [update the application](Updates) section of the skŸlizer wiki.
@@ -18,6 +21,20 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 ### Maybe to add
 
 - add wormhole metadata (really, we already have enough wormhole mappers who does the job better)
+
+## 2019-04-12 (v2.0.4)
+
+- (D)Scan: fixed, scan of lesser quality no longer overwrite the existing scan
+- Scan & (D)Scan: Problem saving structures fixed
+- S(D)Scan: added "Shattered Ice Field" and "Shattered debris Field" (update, see ´ressource/db/skylizer_update_v204.sql.bz2´)
+- (D)Scan: result-table: removed seconds from timestamp, decreased font size for timestamp and user name
+- lot of code changes to improve security and code quality, see skŸlizer on Sonarcloud: https://sonarcloud.io/dashboard?id=chrRtg_eve-skylizer
+
+## 2019-01-23 (v2.0.3)
+
+- User Admin got datatables - public skylizer has more than 600 users, requires a better user management
+- Table length switch defaults now to 25, with furhter steps of 50, 100 and "all".
+- SonarQube Scan, lot of small stuff fixed, some methods refactored
 
 ## 2018-12-15 (v2.0.2)
 

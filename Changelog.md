@@ -10,6 +10,7 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 ### What's next
 
 - implement users wish list (**feel free to suggest!**)
+- support authorisation by alliance
 - darken signatures the older they become
 - remove sites after lifetime has been exceeded / cronjob?
 - cosmicManager parseScan() - does scan match local system?

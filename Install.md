@@ -153,7 +153,7 @@ What you need to have available is:
 ### local.php : User & Corporation access
 
 Please add at least your EVE Online player name right to ´admin´ to enable access to yourself.
-Then you may add some friends into ´user_allow´ or add your corporation (full name, not ticker!) into ´corp_allow´.
+Then you may add some friends into ´user_allow´ or add your corporation (full name, not ticker!) into ´corp_allow´. You also may grant one or more alliances access using ´ally_allow´. 
 If you would like to allow anybody to access your application and to override any setting made in ´user_allow´ and ´corp_allow´ you may set ´allow_all´ to ´YeS´. Then please mind the upper and lower case!
 
 ```php

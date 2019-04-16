@@ -10,7 +10,6 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 ### What's next
 
 - implement users wish list (**feel free to suggest!**)
-- support authorisation by alliance
 - darken signatures the older they become
 - remove sites after lifetime has been exceeded / cronjob?
 - cosmicManager parseScan() - does scan match local system?
@@ -22,6 +21,10 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 ### Maybe to add
 
 - add wormhole metadata (really, we already have enough wormhole mappers who does the job better)
+
+## 2019-04-16 (v2.0.5)
+
+- support authorisation by alliance (see ./config/autoload/local.php : `ally_allow`)
 
 ## 2019-04-12 (v2.0.4)
 

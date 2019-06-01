@@ -11,16 +11,26 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 
 - implement users wish list (**feel free to suggest!**)
 - darken signatures the older they become
-- remove sites after lifetime has been exceeded / cronjob?
 - cosmicManager parseScan() - does scan match local system?
-- support DSCAN
-- scan structures
 - scan structure timers (hack them)
 - add structure timers
 
-### Maybe to add
+## 2019-06-01 (v2.1.1) - *Citadels*
 
-- add wormhole metadata (really, we already have enough wormhole mappers who does the job better)
+- Structures scans (Directional Scanner)
+- get a list with all citadels, engineering complex, refineries and towers
+- Refineries are connected whith the moon scans immediately
+- also get the postions next to a planet, moon, station or stargate with their distance
+- player given names are detected and stored
+- edit details like ownership and name
+- automatic replacement of refineries if type or name has changed
+- improved help for scan and dscan
+- further fixes
+  - remove anomalies and wormholes after a max lifetime of three days has been exceeded
+  - improved user interface, became more condensed
+  - table layout for Scan changed
+  - more feedback in the after scan has been processed
+  - improved filters
 
 ## 2019-04-16 (v2.0.5)
 

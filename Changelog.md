@@ -15,6 +15,12 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - scan structure timers (hack them)
 - add structure timers
 
+## 2019-06-01 (v2.1.2)
+
+- dont show distances for anomalies, the next-celestial detection is not enabled for them
+- changed fonts to Roboto / Roboto Mono for better readability, some more slight changes to the UI
+- while refineries are not neccessary bound to a moon we have to treat them in the same way as any structure when calculating the next celestial and distance
+
 ## 2019-06-01 (v2.1.1) - *Citadels*
 
 - Structures scans (Directional Scanner)

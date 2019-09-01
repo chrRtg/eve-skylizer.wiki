@@ -11,6 +11,7 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 
 - implement users wish list (**feel free to suggest!**)
 - darken signatures the older they become
+- ability to color code entries for structures based on standing (manual, without fetching standings from ESI)
 - cosmicManager parseScan() - does scan match local system?
 - scan structure timers (hack them)
 - add structure timers

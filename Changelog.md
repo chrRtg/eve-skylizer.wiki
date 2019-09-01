@@ -15,6 +15,14 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - scan structure timers (hack them)
 - add structure timers
 
+## 2019-09-01 (v2.1.4)
+
+- remove all moon goo of a moon (requires moon.manage or admin)
+
+## 2019-08-30 (v2.1.3)
+
+- update prices of moon material with prices from evepraisal
+
 ## 2019-06-01 (v2.1.2)
 
 - dont show distances for anomalies, the next-celestial detection is not enabled for them

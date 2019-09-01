@@ -51,12 +51,21 @@ If the script does not run in your environment you should follow the procedure a
 
 ### Update Prices
 
-Updating the prices, fetching them from Eve Database (ESI) is only available from the shell.
+To update prices you may use the shell script provided. Two modes are available:
 
-To update prices from the shell or using a cron-tab use the command
+1. update prices of moon ores and raw moon material via EvePraisal API with Jita prices.
+2. update all prices fetching them from Eve Database (ESI)
+
+To update prices from your shell or use a cron-tab use the command
 
 ~~~shell
 /usr/bin/php ./bin/skylizer_console.php update:prices
+~~~
+
+To update all prices use the commat `prices-all` in your command
+
+~~~shell
+/usr/bin/php ./bin/skylizer_console.php update:prices-all
 ~~~
 
 ### Update Alliance and Corporation data

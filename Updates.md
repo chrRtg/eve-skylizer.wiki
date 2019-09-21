@@ -53,7 +53,7 @@ If the script does not run in your environment you should follow the procedure a
 
 To update prices you may use the shell script provided. Two modes are available:
 
-1. update prices of moon ores and raw moon material via EvePraisal API with Jita prices.
+1. update prices of moon ores and raw moon material from Market.fuzzwork API with Jita prices.
 2. update all prices fetching them from Eve Database (ESI)
 
 To update prices from your shell or use a cron-tab use the command

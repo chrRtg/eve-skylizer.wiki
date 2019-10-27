@@ -10,6 +10,8 @@
 
     3. [Update Alliance and Corporation data](#Update-Alliance-and-Corporation-data)
 
+    4. [Update Corporation Structures and Citadels](#Update-Corporation-Structures-and-Citadels)
+
 2. [Update the application](#update-the-application)
 
     1. [MySQL 5.7 or >](#MySQL-5.7-or->)
@@ -86,6 +88,18 @@ If alliances were updated you may update corporations too.
 /usr/bin/php ./bin/skylizer_console.php update:allycorp --corp
 ~~~
 
+### Update Corporation Structures and Citadels
+
+Updating the corporation structures and citadels, fetching them from Eve Database (ESI) is only available from the shell.
+
+You should run this commands each minute. It has a internal sheduler who will load the data from ESI on a convenient interval, in most cases each 5 minutes. If you feel you need less updates run the update each hour or maybe only once a day.
+
+To update corporation structures and citadels from the shell or using a cron-tab use the command
+
+~~~shell
+/usr/bin/php ./bin/skylizer_console.php update:structures
+~~~
+
 ## Update the application
 
 You may update using git or by updating the files manually e.g. by unzipping the distribution.
@@ -111,6 +125,7 @@ Import the SQL files in this order
 ~~~shell
 ./ressource/db/skylizer_update_v200.sql.bz2
 ./ressource/db/skylizer_basedata.sql.bz2
+./ressource/db/skylizer_update_v220.sql
 ~~~
 
 >This files does not overwrite your data like moons, scans, users, roles or permission.

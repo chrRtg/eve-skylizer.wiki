@@ -15,6 +15,24 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - scan structure timers (hack them)
 - add structure timers
 
+## 2019-10-27 (v2.2.0)
+
+- New login for Corporation directors or at least members with roles "Station Manager" and "Accountant"
+- binary to fetch stations and citatels of the corporations each few minutes to add all your stations to skylizer
+- show details like chunk arrival and fuel expiry
+- support for Ansiblex FLEX structures (Jump Gate, Cyno Jammer, Cyno Beacon) - Kudos to 'pvyParts' for his pull request
+
+> ### update to 2.2.0
+> For details please refer to [How to install](Install)
+>
+> - import `ressource/db/skylizer_update_v220.sql` to update your database
+> - add some entries into `config/autoload/local.php`, see `scope_mining` into array `eve_sso[]`
+> - add some scopes at [EVE Online developers portal](https://developers.eveonline.com/applications):
+>   - `esi-universe.read_structures.v1`
+>   - `esi-corporations.read_structures.v1`
+>   - `esi-industry.read_corporation_mining.v1`
+> - run each minute from cron: `php -f bin/skylizer_console.php update:structures`. For details please refer to [Updates: Update Structures and Citadels](Updates#Update-Corporation-Structures-and-Citadels)
+
 ## 2019-09-21 (v2.1.5)
 
 - update prices of moon material with prices from market.fuzzwork.co.uk instead of evepraisal

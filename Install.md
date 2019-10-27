@@ -75,6 +75,7 @@ cd ./ressource/db/
 bunzip2 *.bz2
 mysql -u root -p skylizer <./skylizer_install.sql
 mysql -u root -p skylizer <./skylizer_basedata.sql
+mysql -u root -p skylizer <./skylizer_update_v220.sql
 ```
 
 ## Apache virtual host
@@ -135,7 +136,7 @@ First go to [EVE Online developers portal](https://developers.eveonline.com/appl
 What you need to have available is:
 
 > your webserver URL. Please add `/auth/index` to your URl in order to generate the *redirect URL*
-> as scope please add `publicData` and `esi-location.read_location.v1`
+> as scope please add `publicData`, `esi-location.read_location.v1`, `esi-universe.read_structures.v1`, `esi-corporations.read_structures.v1` and `esi-industry.read_corporation_mining.v1`
 
 ```php
 'eve_sso' => array (

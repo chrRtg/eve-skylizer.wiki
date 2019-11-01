@@ -15,12 +15,18 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - scan structure timers (hack them)
 - add structure timers
 
+## 2019-1a-01 (v2.2.1)
+
+- remove corporation structures from DB no longer provided by ESI
+- refactoring
+
 ## 2019-10-27 (v2.2.0)
 
 - New login for Corporation directors or at least members with roles "Station Manager" and "Accountant"
 - binary to fetch stations and citatels of the corporations each few minutes to add all your stations to skylizer
 - show details like chunk arrival and fuel expiry
 - support for Ansiblex FLEX structures (Jump Gate, Cyno Jammer, Cyno Beacon) - Kudos to 'pvyParts' for his pull request
+- refactoring and small code optimizations
 
 > ### update to 2.2.0
 > For details please refer to [How to install](Install)

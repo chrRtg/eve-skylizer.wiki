@@ -15,7 +15,12 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - scan structure timers (hack them)
 - add structure timers
 
-## 2019-1a-01 (v2.2.1)
+
+## 2019-10-06 (v2.2.2)
+
+- shell script can now export MoonGoo in the EVE format by userID, solarsystemID or constellationID
+
+## 2019-10-01 (v2.2.1)
 
 - remove corporation structures from DB no longer provided by ESI
 - refactoring

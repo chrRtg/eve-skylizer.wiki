@@ -19,6 +19,7 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 ## 2019-10-06 (v2.2.2)
 
 - shell script can now export MoonGoo in the EVE format by userID, solarsystemID or constellationID
+- sometimes the structures updater hung, will now get reset and restarted after one hour
 
 ## 2019-10-01 (v2.2.1)
 

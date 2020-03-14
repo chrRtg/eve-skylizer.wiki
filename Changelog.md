@@ -1,6 +1,5 @@
 [![Sonarcloud Status](https://sonarcloud.io/api/project_badges/measure?project=chrRtg_eve-skylizer&metric=alert_status)](https://sonarcloud.io/api/project_badges/measure?project=chrRtg_eve-skylizer)
 
-
 # Changelog
 
 To update skŸlizer refer to the [update the application](Updates) section of the skŸlizer wiki.
@@ -15,6 +14,18 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - scan structure timers (hack them)
 - add structure timers
 
+## 2020-03-14 (v2.3.1)
+
+- Chunk duration was not calculated properly
+- better highlight for ripe Chunks and if Fuel goes empty
+- Hover over Chunk or Fuel duration shows due date
+
+## 2020-03-08 (v2.3.0)
+
+- Ally/Corp importer only gets Corporation in Alliances. Now if entering a Corp name or ticker add '+' to force a deep search on ESI,  may take a while but will find anything (issue #30)
+- Error handling of elaborated logins (corp directors) improved
+- Don't overide user settings from database on loging in. (patch from Aaron Kable)
+- composer package name improved to meet upcoming v2 standard
 
 ## 2019-10-06 (v2.2.2)
 
@@ -34,16 +45,17 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - support for Ansiblex FLEX structures (Jump Gate, Cyno Jammer, Cyno Beacon) - Kudos to 'pvyParts' for his pull request
 - refactoring and small code optimizations
 
-> ### update to 2.2.0
-> For details please refer to [How to install](Install)
->
-> - import `ressource/db/skylizer_update_v220.sql` to update your database
-> - add some entries into `config/autoload/local.php`, see `scope_mining` into array `eve_sso[]`
-> - add some scopes at [EVE Online developers portal](https://developers.eveonline.com/applications):
->   - `esi-universe.read_structures.v1`
->   - `esi-corporations.read_structures.v1`
->   - `esi-industry.read_corporation_mining.v1`
-> - run each minute from cron: `php -f bin/skylizer_console.php update:structures`. For details please refer to [Updates: Update Structures and Citadels](Updates#Update-Corporation-Structures-and-Citadels)
+### update to 2.2.0
+
+For details please refer to [How to install](Install)
+
+- import `ressource/db/skylizer_update_v220.sql` to update your database
+- add some entries into `config/autoload/local.php`, see `scope_mining` into array `eve_sso[]`
+- add some scopes at [EVE Online developers portal](https://developers.eveonline.com/applications):
+  - `esi-universe.read_structures.v1`
+  - `esi-corporations.read_structures.v1`
+  - `esi-industry.read_corporation_mining.v1`
+- run each minute from cron: `php -f bin/skylizer_console.php update:structures`. For details please refer to [Updates: Update Structures and Citadels](Updates#Update-Corporation-Structures-and-Citadels)
 
 ## 2019-09-21 (v2.1.5)
 
@@ -90,7 +102,7 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - Scan & (D)Scan: Problem saving structures fixed
 - S(D)Scan: added "Shattered Ice Field" and "Shattered debris Field" (update, see ´ressource/db/skylizer_update_v204.sql.bz2´)
 - (D)Scan: result-table: removed seconds from timestamp, decreased font size for timestamp and user name
-- lot of code changes to improve security and code quality, see skŸlizer on Sonarcloud: https://sonarcloud.io/dashboard?id=chrRtg_eve-skylizer
+- lot of code changes to improve security and code quality, see skŸlizer on Sonarcloud: [https://sonarcloud.io/dashboard?id=chrRtg_eve-skylizer](https://sonarcloud.io/dashboard?id=chrRtg_eve-skylizer)
 
 ## 2019-01-23 (v2.0.3)
 

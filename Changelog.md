@@ -14,6 +14,11 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - scan structure timers (hack them)
 - add structure timers
 
+## 2020-03-29 (v2.4.0)
+
+- New module "Structures", shows next Moons, fuel due for structures and structure timers.
+  The module is in a early state, filter is not supported yet, structure timers are not perfect because of the lack of example data (have no timers yet :) 
+
 ## 2020-03-14 (v2.3.1)
 
 - Chunk duration was not calculated properly

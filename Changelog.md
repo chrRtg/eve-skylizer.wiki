@@ -14,7 +14,11 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - scan structure timers (hack them)
 - add structure timers
 
-## 2020-04-06 (v2.4.1)
+## 2020-04-10 (v2.4.3)
+
+- Bugfix in structur fetch who stalled the queue fixed
+
+## 2020-04-06 (v2.4.1 & v2.4.2)
 
 - Timers now working as expected and visually improved
 - When fetching structures handle 3xx and 5xx ESI errors as recoverables

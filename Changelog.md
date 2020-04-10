@@ -18,7 +18,11 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 
 - Bugfix in structur fetch who stalled the queue fixed
 
-## 2020-04-06 (v2.4.1 & v2.4.2)
+## 2020-04-06 (v2.4.2)
+
+- New moon scan replace the old one
+
+## 2020-04-06 (v2.4.1)
 
 - Timers now working as expected and visually improved
 - When fetching structures handle 3xx and 5xx ESI errors as recoverables

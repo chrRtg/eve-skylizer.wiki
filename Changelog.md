@@ -14,6 +14,16 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - scan structure timers (hack them)
 - add structure timers
 
+## 2020-05-09 (v2.4.5)
+
+- error handling improved to avoid paused queues, catches now err 500 on authorization and token refresh 
+- Structures: show ripe moons also from past 3 days
+- Moons & Scan: show proper chunk arrival time in lists
+
+## 2020-04-11 (v2.4.4)
+
+- timezone set globally to UTC, similar to EVE-ESI to solve problems on some installations
+
 ## 2020-04-10 (v2.4.3)
 
 - Bugfix in structur fetch who stalled the queue fixed

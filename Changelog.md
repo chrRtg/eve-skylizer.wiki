@@ -12,7 +12,17 @@ To update skŸlizer refer to the [update the application](Updates) section of th
 - darken signatures the older they become
 - ability to color code entries for structures based on standing (manual, without fetching standings from ESI)
 - scan structure timers (hack them)
-- add structure timers
+
+## 2021-05-23 (v3.0.0)
+
+- Import and view Mining Ledgers - show them with efficacy grapsh in the new Ledger-View
+- Dashboard improved, show timers, fuel due, chunk due and inactive drills
+- Moon value caculated on price of composition (calculated wit 100% mining yield)
+- PHP7.4 or better as a new precondition
+- Application migrated to Laminas Framework
+- Complete Update of the underlying libraries
+- code fixes to improve security, stability and reliablilty
+- and a lot of small bug fixes and improvements
 
 ## 2020-05-09 (v2.4.5)
 

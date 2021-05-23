@@ -225,7 +225,7 @@ If he run well please have look at the [Update the application](Updates) page in
 Does your Skylizer look like this, with a fat huge error message?
 
 ```php
-Fatal error: Uncaught Zend\ServiceManager\Exception\ServiceNotFoundException: Unable to resolve service "MyLogger" to a factory;
+Fatal error: Uncaught Laminas\ServiceManager\Exception\ServiceNotFoundException: Unable to resolve service "MyLogger" to a factory;
 ```
 
 In this case please clear the application caches with **`rm -Rf ./data/cache/*`** and reload your browser.

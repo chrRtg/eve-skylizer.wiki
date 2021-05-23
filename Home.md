@@ -3,5 +3,6 @@
 ## Content
 
 * [Changelog](Changelog)
-* [Update the application](Updates)
+* [Update the data](Update-Data)
+* [Update the application](Update-Application)
 * [How to install](Install)

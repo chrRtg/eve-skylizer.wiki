@@ -91,7 +91,7 @@ The parameter `--all` is to update not only the structures itself but also to fe
 You may use this example to set up your crontab. Please mind, the path to the php command `/usr/bin/` as well the path to the application command `/var/www/skylizer/` has to be set up for your environment.
 
 ~~~
-0 0-2,4-23 * * *  /usr/bin/php -f /var/www/skylizer/bin/skylizer_console.php update:prices
-3/6 0-2,4-23 * * *  /usr/bin/php -f /var/www/skylizer/bin/skylizer_console.php  update:structures --all
-3 3 * * *  /usr/bin/php -f /var/www/skylizer/bin/skylizer_console.php update:allycorp --ally; /usr/bin/php -f /var/www/skylizer/bin/skylizer_console.php update:allycorp --corp
+0-50/5 0-2,4-23 * * *  /usr/bin/php -f /var/www/skylizer/bin/skylizer_console.php  update:structures
+52/1 0-2,4-23 * * *  /usr/bin/php -f /var/www/skylizer/bin/skylizer_console.php update:prices; /usr/bin/php -f /var/www/skylizer/bin/skylizer_console.php  update:structures --all
+3 3 * * * /usr/bin/php -f /var/www/skylizer/bin/skylizer_console.php update:allycorp --ally; /usr/bin/php -f /var/www/skylizer/bin/skylizer_console.php update:allycorp --corp
 ~~~

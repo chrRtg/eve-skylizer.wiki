@@ -6,7 +6,7 @@ To install  you may click in github the Download button to get skŸlizer as a ZI
 
 This guide is written with a Unix server in mind. However, commands and syntax differ on various environments.
 
-**Example**
+### Example
 
 ```sh
 # works on Linux
@@ -16,7 +16,7 @@ mysql -u root -p skylizer <./skylizer_install.sql
 mysql --user=root --password=skylizer --database=dbname
 ```
 
-##  Install
+## Install
 
 If the download or pull is complete, unpack the archive to some directory.
 It can be your web server home directory (e.g. `/var/www/html`).
@@ -72,17 +72,15 @@ Import database from your skŸlizer respository:
 
 ```sh
 cd ./ressource/db/
-bunzip2 *.bz2
-mysql -u root -p skylizer <./skylizer_install.sql
-mysql -u root -p skylizer <./skylizer_basedata.sql
-mysql -u root -p skylizer <./skylizer_update_v220.sql
+7z skylizer_dist.7z
+mysql -u root -p skylizer <./skylizer_dist.sql
 ```
 
 ## Apache virtual host
 
-Then create an Apache virtual host.
+Create an Apache virtual host.
 
->Please mind: you direct your web server to the ./public subfolder of skŸlizer.
+>Please mind: you must direct your web server to the ./public subfolder of skŸlizer.
 
 ```apache
 <VirtualHost *:80>
@@ -193,23 +191,11 @@ Logfiles are beeing stored in ´./data/log/´, one file each day. Please log-rot
     ],
 ```
 
-### Update  database
+## Update database / set up cron jobs
 
-Now it's time to load the database with fresh data from EVE.
+Now it's time to load the database with fresh data from EVE. And to ensure your skylizer is always up to date you might want to automate it: [Everything about updating the Data](Update-Data)
 
-1. Update the static data
-
-~~~sh
-./bin/import-staticdata.sh [--host="<host-name>"] --database="<db-name>" --user="<db-user>" [--pass="<user-password>"] -f
-~~~
-
-2. Update the prices
-
-~~~sh
-/usr/bin/php ./bin/skylizer_console.php update:prices
-~~~
-
-### GO-GO
+## GO-GO
 
 > As a final step clear the caches with
 
